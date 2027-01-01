@@ -14,11 +14,10 @@
   --mute:#9ea6b8;
   --dim:#3a3f4f;
   --line:rgba(255,255,255,.09);
-  /* Yellow is only the colour of the second subtitle line inside the product demos.
+  /* Second subtitle line in the site's demos: a lighter tint of --accent, so it stays readable over
+     bright footage. This is the site's own styling; the extension keeps its own subtitle colours.
      Decoration uses the purple --accent / --fill set defined at the end of this file. */
-  --sub:#ffd84a;
-  --sub-deep:#f2bd1d;
-  --on-sub:#1d1803;
+  --sub:#cdb8ff;
   /* 2026-12-13: the time-limited SAVE33 offer gets its own color, a marquee rose, so it never reads
      as the everyday Pro purple. Used only by the SAVE33 ticket and the SAVE33 line and button in the
      Pro band; every regular Pro element (plans, hero, Pro tag) stays purple. */
@@ -128,7 +127,7 @@ body::after{content:"";position:fixed;inset:0;z-index:100;pointer-events:none;op
 .kicker i{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 0 rgba(var(--accent-rgb),.6);animation:ping 2.4s ease-out infinite}
 @keyframes ping{0%{box-shadow:0 0 0 0 rgba(var(--accent-rgb),.6)}80%,100%{box-shadow:0 0 0 10px rgba(var(--accent-rgb),0)}}
 
-/* The headline is a subtitle pair: first line white, second line yellow, each with its own cue. */
+/* The headline is a subtitle pair: first line white, second line purple, each with its own cue. */
 .hero h1{margin:28px auto 0;font-family:var(--f-display);font-weight:800;font-size:clamp(33px,7.6vw,120px);line-height:1.02;letter-spacing:-.045em}
 html[lang="en"] .hero h1{font-size:clamp(31px,6.2vw,104px);letter-spacing:-.05em;line-height:.98}
 .hero h1 .cue{display:block;overflow:hidden;padding:.04em .05em .08em}
@@ -242,7 +241,7 @@ html[lang="en"] .h2{letter-spacing:-.05em;line-height:1}
 .pairs li:hover .glyph{transform:translateY(-8px);border-color:rgba(var(--accent-rgb),.6);box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 0 0 1px rgba(var(--accent-rgb),.2),0 0 44px -6px rgba(var(--accent-rgb),.22),0 36px 70px -30px rgba(0,0,0,.95)}
 .pairs li:hover .glyph::after{opacity:1}
 
-/* 1: a paused frame of a show at dusk, with the product's subtitle pair (white over yellow), the CC
+/* 1: a paused frame of a show at dusk, with the product's subtitle pair (white over purple), the CC
    badge and the seek bar a real player shows. */
 .g-pair{background:#05060a}
 .gp-scene{position:absolute;inset:0;z-index:0;background:
@@ -355,7 +354,7 @@ html[lang="en"] .h2{letter-spacing:-.05em;line-height:1}
    toolbar) floats in a soft backlight, tilted a little in space, with a rim light, a drop shadow and
    a pool of light under it. Its screen is a still frame of the hero's live-action footage (the night
    waterfront at ~9.55s, proband-night.jpg) with the line spoken there in the standard two-line form
-   (Japanese white over English yellow). Hovering the band slowly pushes in on the still (Ken Burns,
+   (Japanese white over English purple). Hovering the band slowly pushes in on the still (Ken Burns,
    1 → 1.06 over 3s) while the window turns toward the viewer. The window chrome and the ∞ chip are
    inline SVG layered over and under the image (.pb-back / .pb-screen / .pb-front share the 280×196
    box). Reduced motion: nothing moves. */
@@ -450,7 +449,7 @@ html[lang="en"] .h2{letter-spacing:-.05em;line-height:1}
 .fm-video .vl-stack{bottom:24%}
 /* Overlay type is sized to the frame (cqw), so it stays in proportion at any screen width. */
 .fm-video,.fm-subs{container-type:inline-size}
-.vl{padding:.15em .6em;border-radius:6px;background:rgba(0,0,0,.62);font-family:var(--f-jp);font-weight:700;font-size:clamp(14px,2.4cqw,32px)}
+.vl{padding:.15em .6em;border-radius:6px;background:rgba(6,7,10,.8);font-family:var(--f-jp);font-weight:700;font-size:clamp(14px,2.4cqw,32px)}
 .fm-subs .vl{line-height:1.45;white-space:nowrap}
 .fm-subs .vl-1{color:#fff}
 .fm-subs .vl-2{color:var(--sub)}
@@ -474,7 +473,7 @@ html[lang="en"] .h2{letter-spacing:-.05em;line-height:1}
 @keyframes ring{50%{transform:scale(1.05);opacity:.5}}
 .lock{position:relative;width:calc(var(--s) * .29);height:calc(var(--s) * .24);margin-top:calc(var(--s) * .12);border-radius:calc(var(--s) * .06);background:var(--accent)}
 .lock::before{content:"";position:absolute;left:50%;top:calc(var(--s) * -.15);width:calc(var(--s) * .19);height:calc(var(--s) * .19);transform:translateX(-50%);border:calc(var(--s) * .033) solid var(--accent);border-bottom:0;border-radius:calc(var(--s) * .11) calc(var(--s) * .11) 0 0}
-.lock::after{content:"";position:absolute;left:50%;top:calc(var(--s) * .075);width:calc(var(--s) * .04);height:calc(var(--s) * .08);transform:translateX(-50%);border-radius:3px;background:#1d1803}
+.lock::after{content:"";position:absolute;left:50%;top:calc(var(--s) * .075);width:calc(var(--s) * .04);height:calc(var(--s) * .08);transform:translateX(-50%);border-radius:3px;background:var(--on-accent)}
 .orbit{position:absolute;left:50%;top:50%;width:46cqw;height:46cqw;translate:-50% -50%;border-radius:50%;border:1px solid rgba(var(--accent-rgb),.14);animation:spin 28s linear infinite}
 .orbit>span{position:absolute;left:50%;top:50%;width:0;height:0}
 .orbit>span:nth-child(1){transform:rotate(-90deg) translateX(23cqw) rotate(90deg)}
@@ -629,6 +628,7 @@ html[lang="en"] .h2{letter-spacing:-.05em;line-height:1}
   --haze:192,204,228;
   --accent:#b598ff;
   --accent-rgb:181,152,255;
+  --on-accent:#1a0f33;
   --fill:#5b2bb5;
   --fill-deep:#4a2395;
   --on-fill:#ffffff;
@@ -653,6 +653,7 @@ html[lang="en"] .h2{letter-spacing:-.05em;line-height:1}
 .demo-tag{background:rgba(0,0,0,.74);color:#f2f5fa}
 .plan.pro{border-color:rgba(var(--accent-rgb),.6);background:radial-gradient(100% 70% at 100% 0%,rgba(var(--accent-rgb),.14),transparent 60%),var(--plan-pro)}
 .pb-win rect[fill="#ffd84a"]{fill:var(--accent)}
+.pb-win path[stroke="#1d1803"]{stroke:var(--on-accent)}
 .pb-chip [stroke="#ffd84a"]{stroke:var(--accent)}
 #pb-rim stop[stop-color="#ffd84a"]{stop-color:var(--accent)}
 #pb-back stop[stop-color="#ff9a4c"],#pb-back stop[stop-color="#6f8cff"]{stop-color:rgb(var(--glow))}
@@ -667,3 +668,47 @@ html[lang="en"] .h2{letter-spacing:-.05em;line-height:1}
 .btn-sub:hover,.hero .cta-row .btn-sub:hover{box-shadow:inset 0 0 0 1.5px #efe7ff,0 20px 64px -10px rgba(var(--glow),1)}
 .btn-sub::after{background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.22) 50%,transparent 70%)}
 .header nav a.nav-cta,.pill b,.pro-band-tag,.annual-badge,.gr-main i{box-shadow:inset 0 0 0 1px var(--accent)}
+
+/* ---------- B+ : more purple on the same black ground (colour only, no layout change) ---------- */
+:root{
+  --mute:#b0a9c6;
+  --line:rgba(181,152,255,.18);
+  --screen:#130e24;
+  --fill:#6531c9;
+  --fill-hi:#7c45ea;
+  --fill-deep:#5426ad;
+  --glow:108,56,214;
+  --plan-pro:#1f1142;
+  --plan-pro-hi:#40218a;
+  --edge:#8563d6;
+  --header-bg:rgba(20,13,40,.78);
+}
+
+/* Headings: the second line is purple everywhere, as in the hero. */
+.h2 br~.ph,.h2 .st-line+.st-line{color:var(--head-2)}
+.kicker{border-color:rgba(var(--accent-rgb),.38);background:rgba(var(--accent-rgb),.1);color:#d9ccff}
+
+/* Buttons */
+.btn-sub,.hero .cta-row .btn-sub{background:linear-gradient(180deg,var(--fill-hi),var(--fill))}
+.btn-ghost,.hero .cta-row .btn-ghost{background:rgba(var(--accent-rgb),.14);border-color:var(--edge)}
+.btn-ghost:hover,.hero .cta-row .btn-ghost:hover{background:rgba(var(--accent-rgb),.24);border-color:var(--accent)}
+.header nav a.nav-lang{border-color:rgba(var(--accent-rgb),.4);color:#d9ccff}
+
+/* Plans */
+.plans{position:relative;isolation:isolate}
+.plans::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:100vw;transform:translateX(-50%);z-index:-1;pointer-events:none;background:radial-gradient(60% 40% at 78% 70%,rgba(var(--glow),.34),transparent 72%),radial-gradient(50% 27% at 12% 20%,rgba(var(--glow),.24),transparent 72%)}
+.plan{border-color:rgba(var(--accent-rgb),.34);background:linear-gradient(160deg,#1d1538,var(--screen) 62%)}
+.plan.pro{border-color:var(--accent);background:radial-gradient(110% 80% at 100% 0%,rgba(var(--accent-rgb),.16),transparent 60%),linear-gradient(160deg,var(--plan-pro-hi),var(--plan-pro) 68%);box-shadow:inset 0 1px 0 rgba(239,231,255,.24),0 34px 90px -34px rgba(var(--glow),.95)}
+.plan.pro .note,.plan.pro .price small{color:#cbc2e4}
+.plan-tag{border-color:rgba(var(--accent-rgb),.34)}
+.pro .plan-tag{border-color:var(--accent);background:rgba(var(--accent-rgb),.16);color:#e2d8ff}
+.pro .price{color:#c9b4ff}
+.plan-assurance li{border-color:rgba(var(--accent-rgb),.34);background:rgba(var(--accent-rgb),.09)}
+
+/* Pro band and the small cards follow the same surfaces. */
+:root{--band-1:#3a1d7c;--band-2:#1e1040;--band-3:#140d26;--band-mute:#cbc2e4;--band-deal:#ffa3b5}
+.pro-band-price b{color:#c9b4ff}
+.conds li{border-color:rgba(var(--accent-rgb),.26);background:rgba(var(--accent-rgb),.07)}
+.cond-ic{background:rgba(var(--accent-rgb),.16);border-color:rgba(var(--accent-rgb),.5)}
+.chip{border-color:rgba(var(--accent-rgb),.3);background:rgba(var(--accent-rgb),.08)}
+.faqs summary i{border-color:rgba(var(--accent-rgb),.5);background:rgba(var(--accent-rgb),.1)}
