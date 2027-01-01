@@ -5,7 +5,7 @@ GitHub Pages 向けの静的ランディングページです。ビルド工程�
 ## 構成
 - `index.html`：日本語の紹介ページ
 - `en/index.html`：英語の紹介ページ（日本語版と相互に hreflang でリンク）
-- `assets/dualsub-landing/styles.css`：専用スタイル（2026年12月のリニューアル版。暗いスクリーニングルームを基調に、見出しを白・黄の2段字幕として組むデザイン）
+- `assets/dualsub-landing/styles.css`：専用スタイル（2026年12月のリニューアル版。暗いスクリーニングルームを基調に、見出しを白・紫の2段字幕として組むデザイン。2027年1月1日に装飾の黄を紫へ変更し、黄はデモ内の下段字幕だけに使用）
 - `assets/dualsub-landing/site.js`：ページの動き（スクロールでの出現、ヒーロー画面の傾きの解除、見出しの塗り、ヘッダー、カードのスポットライト）。`<head>` で同期読み込みし、`prefers-reduced-motion` ではすべて最終状態で止める
 - `assets/dualsub-landing/og-image.png`・`og-image-en.png`：SNS共有用のリンクカード画像（1200×630、既存デモ素材から作成）
 - `assets/dualsub-landing/favicon-32.png`・`apple-touch-icon.png`：アイコンから縮小・拡大したファビコン
