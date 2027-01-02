@@ -9,7 +9,7 @@ GitHub Pages 向けの静的ランディングページです。ビルド工程�
 - `assets/dualsub-landing/site.js`：ページの動き（スクロールでの出現、ヒーロー画面の傾きの解除、見出しの塗り、ヘッダー、カードのスポットライト）。`<head>` で同期読み込みし、`prefers-reduced-motion` ではすべて最終状態で止める
 - `assets/dualsub-landing/og-image.png`・`og-image-en.png`：SNS共有用のリンクカード画像（1200×630、既存デモ素材から作成）
 - `assets/dualsub-landing/icon.svg`・`icon-128.png`・`favicon-32.png`：拡張機能のアイコン（`Studio344/nijimaku` の `icons/icon.svg`・`icon-128.png`・`icon-32.png` と同じファイル。拡張機能側が変わったら一緒に差し替える）。ヘッダーとフッターは `icon.svg` を使う
-- `assets/dualsub-landing/apple-touch-icon.png`：同じアイコンの 180×180 版。iOS が角を丸めるため、地の紫を端まで塗っている
+- `assets/dualsub-landing/apple-touch-icon.png`：同じアイコンの 180×180 版。iOS が角を丸めるため、地の色を端まで塗っている
 - `assets/dualsub-landing/hero-scenes.webm`・`hero-scenes-poster.jpg`：ヒーローの動画（拡張機能の Welcome ページと同じ 3 シーン、960×540、24fps）とポスター画像
 - `assets/dualsub-landing/hero-video.js`：ヒーロー動画に字幕デモを同期させる自前スクリプト（台詞の切り替えは Welcome と同じ 0 / 46 / 82 / 164 / 217 フレーム）。CSP は `script-src 'self'`・`media-src 'self'` のみ許可
 - `assets/dualsub-landing/settings-screen.png`：使い方セクションの設定ポップアップ画面（拡張機能 1.0.18 のポップアップをモックデータで描画したキャプチャ、日本語メニュー・Pro 表示、1580×1240。第二言語の色（色見本・スライダー・プレビュー字幕）だけ、画像上で黄から紫へ差し替え済み。左上のアイコンと名前も、画像上で今の Nijimaku のものへ差し替え済み）

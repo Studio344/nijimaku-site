@@ -652,8 +652,6 @@ html[lang="en"] .h2{letter-spacing:-.05em;line-height:1}
 .pro-band-deal{color:var(--band-deal)}
 .demo-tag{background:rgba(0,0,0,.74);color:#f2f5fa}
 .plan.pro{border-color:rgba(var(--accent-rgb),.6);background:radial-gradient(100% 70% at 100% 0%,rgba(var(--accent-rgb),.14),transparent 60%),var(--plan-pro)}
-.pb-win rect[fill="#ffd84a"]{fill:var(--accent)}
-.pb-win path[stroke="#1d1803"]{stroke:var(--on-accent)}
 .pb-chip [stroke="#ffd84a"]{stroke:var(--accent)}
 #pb-rim stop[stop-color="#ffd84a"]{stop-color:var(--accent)}
 #pb-back stop[stop-color="#ff9a4c"],#pb-back stop[stop-color="#6f8cff"]{stop-color:rgb(var(--glow))}
